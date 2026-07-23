@@ -40,3 +40,4 @@ AI-Productivity-Assistant/
 git clone [https://github.com/YOUR-USERNAME/AI-Productivity-Assistant.git](https://github.com/YOUR-USERNAME/AI-Productivity-Assistant.git)
 cd AI-Productivity-Assistant
 pip install -r requirements.txt
+python app.py
