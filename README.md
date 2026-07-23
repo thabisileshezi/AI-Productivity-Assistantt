@@ -37,7 +37,7 @@ AI-Productivity-Assistant/
 * **Language:** Python 3.10+
 * **Framework:** Streamlit / Gradio (UI) or FastAPI (Backend)
 * **LLM Provider:** OpenAI API / Anthropic API / Ollama (Local)
-git clone [https://github.com/Thabisileshez/AI-Productivity-Assistant.git](https://github.com/Thabisileshezi/AI-Productivity-Assistant.git)
+git clone [https://github.com/Thabisileshezi/AI-Productivity-Assistant.git](https://github.com/Thabisileshezi/AI-Productivity-Assistant.git)
 cd AI-Productivity-Assistant
 pip install -r requirements.txt
 python app.py
