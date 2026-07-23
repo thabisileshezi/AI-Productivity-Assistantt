@@ -39,3 +39,4 @@ AI-Productivity-Assistant/
 * **LLM Provider:** OpenAI API / Anthropic API / Ollama (Local)
 git clone [https://github.com/YOUR-USERNAME/AI-Productivity-Assistant.git](https://github.com/YOUR-USERNAME/AI-Productivity-Assistant.git)
 cd AI-Productivity-Assistant
+pip install -r requirements.txt
