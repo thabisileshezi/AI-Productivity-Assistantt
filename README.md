@@ -32,3 +32,8 @@ AI-Productivity-Assistant/
 │   ├── task_planner.py    # Goal decomposition logic
 │   └── researcher.py      # Research & synthesis logic
 └── tests/                 # Unit and integration tests
+## 🛠️ Tech Stack & Prerequisites
+
+* **Language:** Python 3.10+
+* **Framework:** Streamlit / Gradio (UI) or FastAPI (Backend)
+* **LLM Provider:** OpenAI API / Anthropic API / Ollama (Local)
